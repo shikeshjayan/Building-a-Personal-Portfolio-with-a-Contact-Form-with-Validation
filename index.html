@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal-Portfolio</title>
+</head>
+
+<body>
+    <!-- ====Header Section==== -->
+    <header id="home">
+        <!-- Profile Avatar -->
+        <figure>
+            <img src="./images/profile_avatar.jpg" alt="Profile-Avatar" width="200" />
+        </figure>
+
+        <!-- Profile Name and Tagline -->
+
+        <h1>Shikesh Jayan</h1>
+        <p><b>Full Stack Web Developer</b></p>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <!-- Navigation: Back to Top -->
+            <a href="#home"></a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main Contents -->
+    <main>
+        <!-- ====About Me Section==== -->
+        <section id="about">
+            <h3><u>About Me</u></h3>
+            <p>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I'm a Full Stack Web Developer with a
+                strong passion for building scalable, efficient, and user-friendly web
+                applications.<br>Skilled in both front-end and back-end technologies, I
+                enjoy turning complex problems into simple, elegant solutions.<br>On the
+                front end, I work with HTML, CSS, JavaScript, and modern frameworks like
+                React to create responsive and engaging interfaces.<br> On the back end, I'm
+                experienced in Node.js, Express, and databases such as MongoDB and SQL,
+                ensuring smooth functionality and reliable performance. <br>Beyond coding, I
+                value clean architecture, collaboration, and continuous learning.
+                Whether it's designing intuitive UIs, optimizing APIs, or deploying apps
+                to the cloud, I strive to deliver high-quality solutions that make a
+                real impact.
+            </p>
+        </section>
+        <!-- ====Skills Section -->
+
+        <section>
+            <h3><u>Skills</u></h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>MongoDB</li>
+                <li>Express.js</li>
+                <li>React.js</li>
+                <li>Node.js</li>
+            </ul>
+        </section>
+        <!-- ====Projects Section==== -->
+        <section id="projects">
+            <h3><u>Projects</u></h3>
+            <article>
+                <!-- Website Project -->
+                <h5><u>Project-1: Personal Website</u></h5>
+                <p>
+                    I designed and developed my personal portfolio website using HTML,
+                    CSS, and JavaScript. <br />The site is fully responsive, includes
+                    smooth animations, and features an interactive contact form,
+                    <br />making it both engaging and easy to navigate on any device.
+                </p>
+                <figure>
+                    <a href="./images/website_enlarge.png" target="_self">
+                        <img src="./images/website.png" alt="Demo of Personal Website Project" width="150" />
+                        <figcaption>Demo of Personal Website Project</figcaption>
+                    </a>
+                </figure>
+            </article>
+            <article>
+                <!-- To-do-list Project -->
+                <h5><u>Project-2: To-do-list App</u>p</h5>
+                <p>
+                    Built a simple to-do list web app with HTML, CSS, and JavaScript.
+                    <br />Users can add, edit, and delete tasks, with changes saved in
+                    local storage for persistence.
+                </p>
+                <figure>
+                    <a href="./images/todoapp_enlarge.png">
+                        <img src="./images/todoapp.png" alt="Demo of To-do-list App Project" width="150" />
+                        <figcaption>Demo of To-do-list App Project</figcaption>
+                    </a>
+                </figure>
+            </article>
+            <article>
+                <!-- Weather App Project -->
+                <h5><u>Project-3: Weather App</u></h5>
+                <p>
+                    Created a weather forecast app using JavaScript and a public API.
+                    <br />It allows users to search for a city and view real-time
+                    weather details in a clean, responsive design.
+                </p>
+                <figure>
+                    <a href="./images/weatherapp_enlarge.png" target="_self">
+                        <img src="./images/weatherapp.png" alt="Demo of Weather App Project" width="150" />
+                        <figcaption>Demo of Weather App Project</figcaption>
+                    </a>
+                </figure>
+            </article>
+        </section>
+        <br>
+        <!-- ====Contact Details==== -->
+
+        <section id="contact">
+            <h3><u>Contact</u></h3>
+            <p><a href="mailto:https://mail.google.com/" target="_blank">shikeshjayan@gmail.com</a></p>
+            <p><a href="tel:+91859-873-8123" target="_blank">+91 859-873-8123</a></p>
+            <p><a href="https://www.linkedin.com/"
+                    target="_blank">LinkedIn:https://www.linkedin.com/in/shikesh.jayan</a></p>
+            <p><a href="https://github.com/" target="_blank">GitHub: https://github.com/shikesh.jayan</a>
+        </section>
+        <!-- ====Contact Form==== -->
+        <section>
+            <h3><u>Contact Me</u></h3>
+            <form>
+                <table>
+                    <tr>
+                        <td><label for="fname">Full Name</label></td>
+                        <td><input type="text" id="fname" name="fname" placeholder="John Issac" minlength="3"
+                                maxlength="30" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Email</label></td>
+                        <td><input type="email" id="email" name="email" placeholder="address@domain.com" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="subject">Subject</label></td>
+                        <td><input name="subject" id="subject" minlength="5" maxlength="15"></input></td>
+                    </tr>
+                    <tr>
+                        <td><label for="message">Message</label></td>
+                        <td><textarea name="message" id="message" rows="3" cols="20" minlength="10" maxlength="150" placeholder="Write..."
+                                required></textarea></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <button type="submit">Submit</button>
+                        </td>
+                        <td><button type="reset">Reset</button></td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+    </main>
+    <br>
+    <br>
+    <!-- ====Footer Section==== -->
+    <footer>
+        <p>&copy;2025 Shikesh Jayan. All rights reserved.</p>
+        <br>
+        <!-- Back to Top -->
+        <p><a href="#home">Back to Top &uarr;</a></p>
+    </footer>
+</body>
+
+</html>
